@@ -103,7 +103,7 @@
 | 🎲 **윱놀이 (UbNori)** <br/> `진행 중` | 대학 대항전 실시간 온라인 윷놀이 | 개인 · 전 영역 단독 | `Spring Boot 4` `WebSocket` `Redis` `ECS Fargate` `Terraform` | [📄](https://dongyuppen.github.io/posts/ubnori/) · [💻](https://github.com/UbNori/ubnori-backend) |
 | 🌉 **을지브릿지** <br/> `진행 중` | 재학·휴학·졸업생 통합 커뮤니티 | **총괄** (24명 팀) | `기획` `API 계약` `일정·인원 관리` | [📄](https://dongyuppen.github.io/posts/eulji-bridge/) · [💻](https://github.com/EuljiBridge/eulji-bridge-server) |
 | 🐑 **털 한 올** <br/> `해커톤 · 운영 종료` | AI 마음 돌봄 서비스 (2026 간지톤) | **팀장 · 백엔드 리드** (6명 팀) | `Spring Boot 4.1` `SSE` `LLM` `AES-256-GCM` | [📄](https://dongyuppen.github.io/posts/teolhanol/) · [💻](https://github.com/2026Ganzi-Thon/2026_GANZITHON_TEAM_15_BE) |
-| 🛒 **BestPay** <br/> `미배포` | 문구점 온라인 주문·매장 픽업 | 개인 · 설계/개발 | `Spring Boot 4` `MySQL` `Flyway` `OAuth2` `JWT` | [📄](https://dongyuppen.github.io/posts/bestpay/) |
+| 🛒 **BestPay** <br/> `미배포` | 문구점 온라인 주문·매장 픽업 | 개인 · 설계/개발 | `Spring Boot 4` `MySQL` `Flyway` `OAuth2` `JWT` | [📄](https://dongyuppen.github.io/posts/bestpay/) · [💻](https://github.com/bestpay-dev/bestpay-api) |
 | 🤖 **EulGPT** <br/> `운영 종료` | 을지대 전용 학사정보 AI 챗봇 | 백엔드 (EIS 연동 API) | `Python` `FastAPI` | [📄](https://dongyuppen.github.io/posts/eulgpt/) · [💻](https://github.com/dongyuppen/eulgpt-eis-api-samples) |
 | 🏥 **MediNote** | QR 기반 사전 진료(문진) 연동 시스템 | 개인 · 설계/개발 | `Spring Boot` `MySQL` `AWS` `HL7 FHIR` | [📄](https://dongyuppen.github.io/posts/medinote-project/) |
 | 👋 **Hello Friends** <br/> `운영 종료` | 신·편입생 드림데이즈 친구 매칭 서비스 | 백엔드 · 인프라 | `Spring Boot` `JPA` `AWS` | [📄](https://dongyuppen.github.io/posts/hello-friends/) · [💻](https://github.com/dongyuppen/hellofriend_BE) |
