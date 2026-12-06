@@ -10,7 +10,7 @@
 
 <a href="https://dongyuppen.github.io"><img src="https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:dongyuppen@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/%EB%8F%99%EC%97%BD-%EA%B9%80-0a2855423"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/dongyup-kim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <img src="https://komarev.com/ghpvc/?username=dongyuppen&style=for-the-badge&color=0F2027&label=VISITORS" alt="visitors" />
 
 </div>
@@ -99,11 +99,12 @@
 
 | 프로젝트 | 소개 | 역할 | 기술 | 링크 |
 | :--- | :--- | :--- | :--- | :---: |
-| 🛫 **Crewing** <br/> `진행 중` | 항공 승무원 스케줄 관리 앱 | 백엔드 · AWS 인프라 | `Spring Boot` `MySQL` `Redis` `AWS` `Docker` `i18n` | [📄](https://dongyuppen.github.io/posts/crewing/) |
-| 🎲 **윱놀이 (UbNori)** <br/> `진행 중` | 대학 대항전 실시간 온라인 윷놀이 | 개인 · 전 영역 단독 | `Spring Boot 4` `WebSocket` `Redis` `ECS Fargate` `Terraform` | [📄](https://dongyuppen.github.io/posts/ubnori/) |
-| 🌉 **을지브릿지** <br/> `진행 중` | 재학·휴학·졸업생 통합 커뮤니티 | **총괄** (24명 팀) | `기획` `API 계약` `일정·인원 관리` | [📄](https://dongyuppen.github.io/posts/eulji-bridge/) |
+| 🛫 **Crewing** <br/> `진행 중` | 항공 승무원 스케줄 관리 앱 <br/> 2025.10 출시 · 가입자 약 1만 명 | 백엔드 · AWS 인프라 | `Spring Boot` `MySQL` `Redis` `AWS` `Docker` `i18n` | [📄](https://dongyuppen.github.io/posts/crewing/) · [💻](https://github.com/dongyuppen/crewing-backend-samples) |
+| 🎲 **윱놀이 (UbNori)** <br/> `진행 중` | 대학 대항전 실시간 온라인 윷놀이 | 개인 · 전 영역 단독 | `Spring Boot 4` `WebSocket` `Redis` `ECS Fargate` `Terraform` | [📄](https://dongyuppen.github.io/posts/ubnori/) · [💻](https://github.com/UbNori/ubnori-backend) |
+| 🌉 **을지브릿지** <br/> `진행 중` | 재학·휴학·졸업생 통합 커뮤니티 | **총괄** (24명 팀) | `기획` `API 계약` `일정·인원 관리` | [📄](https://dongyuppen.github.io/posts/eulji-bridge/) · [💻](https://github.com/EuljiBridge/eulji-bridge-server) |
+| 🐑 **털 한 올** <br/> `해커톤 · 운영 종료` | AI 마음 돌봄 서비스 (2026 간지톤) | **팀장 · 백엔드 리드** (6명 팀) | `Spring Boot 4.1` `SSE` `LLM` `AES-256-GCM` | [📄](https://dongyuppen.github.io/posts/teolhanol/) · [💻](https://github.com/2026Ganzi-Thon/2026_GANZITHON_TEAM_15_BE) |
 | 🛒 **BestPay** <br/> `미배포` | 문구점 온라인 주문·매장 픽업 | 개인 · 설계/개발 | `Spring Boot 4` `MySQL` `Flyway` `OAuth2` `JWT` | [📄](https://dongyuppen.github.io/posts/bestpay/) |
-| 🤖 **EulGPT** <br/> `운영 종료` | 을지대 전용 학사정보 AI 챗봇 | 백엔드 (EIS 연동 API) | `Python` `FastAPI` | [📄](https://dongyuppen.github.io/posts/eulgpt/) |
+| 🤖 **EulGPT** <br/> `운영 종료` | 을지대 전용 학사정보 AI 챗봇 | 백엔드 (EIS 연동 API) | `Python` `FastAPI` | [📄](https://dongyuppen.github.io/posts/eulgpt/) · [💻](https://github.com/dongyuppen/eulgpt-eis-api-samples) |
 | 🏥 **MediNote** | QR 기반 사전 진료(문진) 연동 시스템 | 개인 · 설계/개발 | `Spring Boot` `MySQL` `AWS` `HL7 FHIR` | [📄](https://dongyuppen.github.io/posts/medinote-project/) |
 | 👋 **Hello Friends** <br/> `운영 종료` | 신·편입생 드림데이즈 친구 매칭 서비스 | 백엔드 · 인프라 | `Spring Boot` `JPA` `AWS` | [📄](https://dongyuppen.github.io/posts/hello-friends/) · [💻](https://github.com/dongyuppen/hellofriend_BE) |
 | 🏆 **캠잡 (Camp-job)** | 교내 활동 기반 경력 관리 플랫폼 <br/> **아이디어톤 2등 수상** | 백엔드 | `Spring Boot` `AWS` | [📄](https://dongyuppen.github.io/posts/camp-job/) |
@@ -111,7 +112,9 @@
 | 🛒 **시장통** | 성남시 전통시장 가게 추천 챗봇 | 백엔드 | `Spring Boot` `Chatbot` | [📄](https://dongyuppen.github.io/posts/market-tong/) |
 | 📸 **어른사자들의 포토부스** | 성년의 날 온라인 사진 출력 연동 서비스 | 백엔드 · API 설계 | `Spring Boot` `AWS S3` `QR` | [📄](https://dongyuppen.github.io/posts/photo-booth/) |
 
-<div align="right"><sub>📄 상세 회고 · 💻 소스 코드</sub></div>
+<div align="right"><sub>📄 상세 회고 · 💻 소스 코드 (크루윙·을지피티는 팀 동의 후 공개한 발췌, 윱놀이·을지브릿지는 대표 저장소)</sub></div>
+
+> 📝 설계·검증 과정과 확인하지 못한 점을 정리한 **[기술 글 26편](https://dongyuppen.github.io/tech-blog/)**
 
 <br/>
 
@@ -151,9 +154,11 @@
 2025.03 ─ 현재       을지대학교 의료IT학과 4학년 (편입 · 졸업예정)
 
 2025      멋쟁이사자처럼 13기  ·  백엔드 파트원
+2026.01 ─ 멋쟁이사자처럼 14기  ·  대표 · 백엔드 파트장
 2026.02 ─ EulGPT(을지피티)     ·  백엔드 크루원 (2026.06 종료)
-2026    ─ Crewing(크루윙)      ·  백엔드 크루원 / AWS 인프라
-2026    ─ 멋쟁이사자처럼 14기  ·  대표 · 백엔드 파트장
+2026.07 ─ Crewing(크루윙)      ·  백엔드 크루원 / AWS 인프라
+2026.09 ─ 을지브릿지           ·  프로젝트 총괄 (24명)
+2026.11 ─ 간지톤 '털 한 올'    ·  팀장 · 백엔드 리드
 ```
 
 <br/>
@@ -192,7 +197,7 @@
 
 <a href="https://dongyuppen.github.io"><img src="https://img.shields.io/badge/Portfolio-2C5364?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 <a href="mailto:dongyuppen@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/%EB%8F%99%EC%97%BD-%EA%B9%80-0a2855423"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/dongyup-kim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=140&section=footer" alt="footer" />
 
