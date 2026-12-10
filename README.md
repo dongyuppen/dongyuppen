@@ -103,12 +103,12 @@
 | 🐑 **털 한 올** <br/> `해커톤 · 운영 종료` | AI 마음 돌봄 서비스 (2026 간지톤) | **팀장 · 백엔드 리드** (6명 팀) | `Spring Boot 4.1` `SSE` `LLM` `AES-256-GCM` | [📄](https://dongyuppen.github.io/posts/teolhanol/) · [💻](https://github.com/2026Ganzi-Thon/2026_GANZITHON_TEAM_15_BE) |
 | 🛒 **BestPay** <br/> `미배포` | 문구점 온라인 주문·매장 픽업 | 개인 · 설계/개발 | `Spring Boot 4` `MySQL` `Flyway` `OAuth2` `JWT` | [📄](https://dongyuppen.github.io/posts/bestpay/) · [💻](https://github.com/bestpay-dev/bestpay-api) |
 | 🤖 **EulGPT** <br/> `운영 종료` | 을지대 전용 학사정보 AI 챗봇 | 백엔드 (EIS 연동 API) | `Python` `FastAPI` | [📄](https://dongyuppen.github.io/posts/eulgpt/) · [💻](https://github.com/dongyuppen/eulgpt-eis-api-samples) |
-| 🏥 **MediNote** | QR 기반 사전 진료(문진) 연동 시스템 | 개인 · 설계/개발 | `Spring Boot` `MySQL` `AWS` `HL7 FHIR` | [📄](https://dongyuppen.github.io/posts/medinote-project/) |
+| 🏥 **MediNote** | QR 기반 사전 진료(문진) 연동 시스템 | 개인 · 설계/개발 | `Spring Boot` `MySQL` `HL7 FHIR` | [📄](https://dongyuppen.github.io/posts/medinote-project/) |
 | 👋 **Hello Friends** <br/> `운영 종료` | 신·편입생 드림데이즈 친구 매칭 서비스 | 백엔드 · 인프라 | `Spring Boot` `JPA` `AWS` | [📄](https://dongyuppen.github.io/posts/hello-friends/) · [💻](https://github.com/dongyuppen/hellofriend_BE) |
 | 🏆 **캠잡 (Camp-job)** | 교내 활동 기반 경력 관리 플랫폼 <br/> **아이디어톤 2등 수상** | 백엔드 | `Spring Boot` `AWS` | [📄](https://dongyuppen.github.io/posts/camp-job/) |
 | 📚 **강의줍줍** | 대규모 트래픽 대비 AI 수강신청 시스템 | 백엔드 | `Spring Boot` `MySQL` `동시성 제어` | [📄](https://dongyuppen.github.io/posts/joobjoob/) |
 | 🛒 **시장통** | 성남시 전통시장 가게 추천 챗봇 | 백엔드 | `Spring Boot` `Chatbot` | [📄](https://dongyuppen.github.io/posts/market-tong/) |
-| 📸 **어른사자들의 포토부스** | 성년의 날 온라인 사진 출력 연동 서비스 | 백엔드 · API 설계 | `Spring Boot` `AWS S3` `QR` | [📄](https://dongyuppen.github.io/posts/photo-booth/) |
+| 📸 **Lionism(라이온이즘)** | 성년의 날 포토부스 온라인 사진 출력 서비스 | 백엔드 · API 설계 | `Spring Boot` `AWS S3` `QR` | [📄](https://dongyuppen.github.io/posts/photo-booth/) |
 
 <div align="right"><sub>📄 상세 회고 · 💻 소스 코드 (크루윙·을지피티는 팀 동의 후 공개한 발췌, 윱놀이·을지브릿지는 대표 저장소)</sub></div>
 
