@@ -33,7 +33,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,nodejs,react,ts,graphql,mysql,redis,postgres,mongodb&theme=dark" alt="backend stack" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,react,ts,mysql,redis&theme=dark" alt="backend stack" />
 <br/>
 <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,nginx,linux,git,github,idea&theme=dark" alt="infra stack" />
 
@@ -47,8 +47,6 @@
       <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
       <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" />
       <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" />
-      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
       <img src="https://img.shields.io/badge/STOMP%20WebSocket-000000?style=flat-square&logo=socketdotio&logoColor=white" />
     </td>
   </tr>
@@ -57,9 +55,6 @@
     <td>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" />
-      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
     </td>
   </tr>
   <tr>
