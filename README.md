@@ -24,7 +24,7 @@
 - 🛫 현재 항공 승무원 스케줄 관리 앱 **[Crewing(크루윙)](https://dongyuppen.github.io/posts/crewing/)** ([공식 홈페이지](https://www.crewing.info/)) 백엔드 크루원으로, 백엔드 개발과 **AWS 인프라 운영**을 함께 담당하고 있습니다. 최근에는 **다국어(한/영/일) 지원**, **전체 코드베이스 버그 리스크 분석**, **N+1 쿼리 제거**, **모니터링·알림 체계 구축** 등 운영 안정화를 주도하고 있습니다.
 - 🏥 **의료IT학과** 전공자로서 **EMR · FHIR · OCS · PACS** 등 HIS(병원정보시스템) 도메인에 대한 이해를 갖추고 있습니다.
 - ☁️ 기능 구현을 넘어 **AWS 인프라를 직접 구축**(EC2 · ALB · RDS · ElastiCache)하고, 실제 유저 대상 서비스를 **배포·운영**한 경험이 있습니다.
-- 🦁 **멋쟁이사자처럼** 13기 백엔드 파트원, 14기 **대표 · 백엔드 파트장**을 역임하며 리더십과 협업 역량을 쌓았습니다. 현재 **24명 규모 단체 프로젝트 [을지브릿지](https://dongyuppen.github.io/posts/eulji-bridge/)의 총괄**을 맡고 있습니다.
+- 🦁 **멋쟁이사자처럼** 13기 백엔드 파트원, 14기 **대표 · 백엔드 파트장**을 역임하며 리더십과 협업 역량을 쌓았습니다. 14기 대표로서 **신입 부원 모집과 면접을 직접 진행**했고, 백엔드 파트장으로서 **1년 내내 정기 세션**에서 Java · Spring Boot · Git · AWS 배포를 가르쳤습니다.
 - 🎯 **백엔드 개발**, 그중에서도 **HIS(병원정보시스템) · 헬스케어 도메인**으로의 진출을 목표로 기술 역량을 고도화하고 있습니다.
 
 <br/>
@@ -94,7 +94,6 @@
 | :--- | :--- | :--- | :--- | :---: |
 | 🛫 **Crewing** <br/> `진행 중` | 항공 승무원 스케줄 관리 앱 <br/> 2025.10 출시 · 가입자 약 1만 명 | 백엔드 · AWS 인프라 | `Spring Boot` `MySQL` `Redis` `AWS` `Docker` `i18n` | [📄](https://dongyuppen.github.io/posts/crewing/) · [💻](https://github.com/dongyuppen/crewing-backend-samples) |
 | 🎲 **윱놀이 (UbNori)** <br/> `진행 중` | 대학 대항전 실시간 온라인 윷놀이 | 개인 · 기획/백엔드/프론트 | `Spring Boot 4` `WebSocket` `Redis` `React` | [📄](https://dongyuppen.github.io/posts/ubnori/) · [💻](https://github.com/UbNori/ubnori-backend) |
-| 🌉 **을지브릿지** <br/> `진행 중` | 재학·휴학·졸업생 통합 커뮤니티 | **총괄** (24명 팀) | `기획` `API 계약` `일정·인원 관리` | [📄](https://dongyuppen.github.io/posts/eulji-bridge/) · [💻](https://github.com/EuljiBridge/eulji-bridge-server) |
 | 🐑 **털 한 올** <br/> `해커톤 · 운영 종료` | AI 마음 돌봄 서비스 (2026 간지톤) | **팀장 · 백엔드 리드** (6명 팀) | `Spring Boot 4.1` `SSE` `LLM` `AES-256-GCM` | [📄](https://dongyuppen.github.io/posts/teolhanol/) · [💻](https://github.com/2026Ganzi-Thon/2026_GANZITHON_TEAM_15_BE) |
 | 🛒 **BestPay** <br/> `미배포` | 문구점 온라인 주문·매장 픽업 | 개인 · 설계/개발 | `Spring Boot 4` `MySQL` `Flyway` `OAuth2` `JWT` | [📄](https://dongyuppen.github.io/posts/bestpay/) · [💻](https://github.com/bestpay-dev/bestpay-api) |
 | 🤖 **EulGPT** <br/> `운영 종료` | 을지대 전용 학사정보 AI 챗봇 | 백엔드 (EIS 연동 API) | `Python` `FastAPI` | [📄](https://dongyuppen.github.io/posts/eulgpt/) · [💻](https://github.com/dongyuppen/eulgpt-eis-api-samples) |
@@ -105,7 +104,7 @@
 | 🛒 **시장통** | 성남시 전통시장 가게 추천 챗봇 | 백엔드 | `Spring Boot` `Chatbot` | [📄](https://dongyuppen.github.io/posts/market-tong/) |
 | 📸 **Lionism(라이온이즘)** | 성년의 날 포토부스 온라인 사진 출력 서비스 | 백엔드 · API 설계 | `Spring Boot` `AWS S3` `QR` | [📄](https://dongyuppen.github.io/posts/photo-booth/) |
 
-<div align="right"><sub>📄 상세 회고 · 💻 소스 코드 (크루윙·을지피티는 팀 동의 후 공개한 발췌, 윱놀이·을지브릿지는 대표 저장소)</sub></div>
+<div align="right"><sub>📄 상세 회고 · 💻 소스 코드 (크루윙·을지피티는 팀 동의 후 공개한 발췌, 윱놀이는 대표 저장소)</sub></div>
 
 > 📝 설계·검증 과정과 확인하지 못한 점을 정리한 **[기술 글 25편](https://dongyuppen.github.io/tech-blog/)**
 
@@ -150,7 +149,6 @@
 2026.01 ─ 멋쟁이사자처럼 14기  ·  대표 · 백엔드 파트장
 2026.02 ─ EulGPT(을지피티)     ·  백엔드 크루원 (2026.06 종료)
 2026.07 ─ Crewing(크루윙)      ·  백엔드 크루원 / AWS 인프라
-2026.09 ─ 을지브릿지           ·  프로젝트 총괄 (24명)
 2026.11 ─ 간지톤 '털 한 올'    ·  팀장 · 백엔드 리드
 ```
 
